@@ -1,0 +1,8 @@
+{
+  "_fixture_kind": "SYNTHETIC_NOT_FROM_ETERNA",
+  "id": "synthetic-hairpin",
+  "type": "Challenge",
+  "secstruct": "((((....))))",
+  "beginseq": "AAAAAAAAAAAA",
+  "constraints": "G,4,C,4,MINMUTATION,8,MUTATION,8"
+}

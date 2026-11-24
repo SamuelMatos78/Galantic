@@ -1,0 +1,8 @@
+{
+  "_fixture_kind": "SYNTHETIC_NOT_FROM_ETERNA",
+  "id": "synthetic-bulge",
+  "type": "Challenge",
+  "secstruct": "((((.((((....))))))))",
+  "beginseq": "AAAAAAAAAAAAAAAAAAAAA",
+  "constraints": "G,8,C,8,MINMUTATION,16,MUTATION,16"
+}

@@ -1,0 +1,122 @@
+{
+  "_fixture_kind": "SYNTHETIC_NOT_FROM_ETERNA",
+  "id": "local-csp-coupled-quotas",
+  "secstruct": "((((((....))))))",
+  "beginseq": "ACGUACGUACGUACGU",
+  "domains": [
+    "UG",
+    "UC",
+    "A",
+    "AUGC",
+    "AG",
+    "AGC",
+    "A",
+    "A",
+    "A",
+    "A",
+    "AUGC",
+    "GC",
+    "UGC",
+    "UG",
+    "AUGC",
+    "GC"
+  ],
+  "constraints": [
+    {
+      "name": "A",
+      "args": [
+        5
+      ]
+    },
+    {
+      "name": "MAXA",
+      "args": [
+        5
+      ]
+    },
+    {
+      "name": "U",
+      "args": [
+        2
+      ]
+    },
+    {
+      "name": "MAXU",
+      "args": [
+        2
+      ]
+    },
+    {
+      "name": "G",
+      "args": [
+        5
+      ]
+    },
+    {
+      "name": "MAXG",
+      "args": [
+        5
+      ]
+    },
+    {
+      "name": "C",
+      "args": [
+        4
+      ]
+    },
+    {
+      "name": "MAXC",
+      "args": [
+        4
+      ]
+    },
+    {
+      "name": "AU",
+      "args": [
+        1
+      ]
+    },
+    {
+      "name": "AUMAX",
+      "args": [
+        1
+      ]
+    },
+    {
+      "name": "GU",
+      "args": [
+        1
+      ]
+    },
+    {
+      "name": "GUMAX",
+      "args": [
+        1
+      ]
+    },
+    {
+      "name": "GCMIN",
+      "args": [
+        4
+      ]
+    },
+    {
+      "name": "GC",
+      "args": [
+        4
+      ]
+    },
+    {
+      "name": "MUTATION",
+      "args": [
+        12
+      ]
+    },
+    {
+      "name": "MINMUTATION",
+      "args": [
+        12
+      ]
+    }
+  ]
+}

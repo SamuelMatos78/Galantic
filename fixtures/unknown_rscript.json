@@ -1,0 +1,8 @@
+{
+  "id": 90000002,
+  "type": "Basic",
+  "secstruct": "....",
+  "beginseq": "AAAA",
+  "constraints": "",
+  "rscript": "ChangeSequence AAAA;"
+}

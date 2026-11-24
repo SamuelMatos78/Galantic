@@ -1,0 +1,6 @@
+{
+  "id": "finishing-bulge",
+  "objective": [{"type": "single", "secstruct": "((((((((((.(....)))))))))))"}],
+  "secstruct": "((((((((((.(....)))))))))))",
+  "constraints": "SHAPE,0"
+}

@@ -1,0 +1,9 @@
+{
+  "_fixture_kind": "SYNTHETIC_NOT_FROM_ETERNA",
+  "id": "pair-quotas-nested",
+  "type": "Challenge",
+  "secstruct": "((..((...))..))",
+  "beginseq": "GAAAAAAAAAAAAAU",
+  "locks": "xooooooooooooox",
+  "constraints": "AU,1,GU,1,GC,2,G,2,C,1,U,2,MUTATION,5,MINMUTATION,4"
+}

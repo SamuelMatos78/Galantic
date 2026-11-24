@@ -1,0 +1,8 @@
+{
+  "_fixture_kind": "SYNTHETIC_NOT_FROM_ETERNA",
+  "id": "synthetic-multiloop",
+  "type": "Challenge",
+  "secstruct": "((((..((((....))))..((((....))))..))))",
+  "beginseq": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "constraints": "G,12,C,12,MINMUTATION,24,MUTATION,24"
+}

@@ -1,0 +1,6 @@
+{
+  "secstruct": "....",
+  "beginseq": "UUUU",
+  "locks": "oooo",
+  "constraints": [{"name": "A", "args": [4], "hard": false}]
+}

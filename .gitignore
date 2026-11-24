@@ -1,0 +1,38 @@
+# Build artifacts
+/build/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+core
+core.*
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+
+# Local solver output and checkpoints
+/local-data/
+/puzzle-*.json
+/report.json
+/report-*.json
+/resultado*.json
+/pesquisa*.json
+*.ndjson
+*.jsonl
+*.tmp
+*.lock
+*.state.json
+*.state.json.evidence/
+eterna-local-scripts.zip
+dataEternal/
+data/

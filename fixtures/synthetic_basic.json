@@ -1,0 +1,12 @@
+{
+  "_fixture_kind": "SYNTHETIC_NOT_FROM_ETERNA",
+  "id": "synthetic-basic-001",
+  "type": "Basic",
+  "secstruct": "((....))",
+  "beginseq": "GAAAAAAC",
+  "locks": "x......x",
+  "constraints": "MUTATION,3",
+  "objective": "[{\"secstruct\":\"((....))\"}]",
+  "usetails": 0,
+  "check_hairpin": 0
+}

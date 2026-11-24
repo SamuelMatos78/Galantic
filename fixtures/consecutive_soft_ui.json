@@ -1,0 +1,9 @@
+{
+  "id": 90000001,
+  "type": "Progression",
+  "secstruct": "....",
+  "beginseq": "AAAU",
+  "locks": "oooo",
+  "constraints": "SOFT,0,CONSECUTIVE_A,4",
+  "rscript": "#PRE-HideUI; ShowUIHighlight palette, paletteHighlight; WaitForTextBox \"example\""
+}

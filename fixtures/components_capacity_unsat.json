@@ -1,0 +1,8 @@
+{
+  "_fixture_kind": "SYNTHETIC_NOT_FROM_ETERNA",
+  "id": "synthetic-capacity_unsat",
+  "type": "Challenge",
+  "secstruct": "....",
+  "beginseq": "AAAA",
+  "constraints": "A,3,U,2"
+}

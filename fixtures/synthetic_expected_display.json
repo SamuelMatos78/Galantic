@@ -1,0 +1,9 @@
+{
+  "_reference_kind": "SYNTHETIC_EXPECTATION_NOT_FROM_ETERNA",
+  "puzzle_id": "synthetic-basic-001",
+  "candidate": "GUAAAUAC",
+  "displayed_evaluation": {
+    "mutation_count": 2,
+    "mutation_constraints_satisfied": true
+  }
+}
